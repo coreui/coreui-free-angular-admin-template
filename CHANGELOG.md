@@ -2,6 +2,20 @@
 
 ---
 
+#### `5.7.45` for Angular 22.3.0
+
+- chore(deps): update `@coreui/angular` to 5.7.45
+  - `@coreui/angular` to version 5.7.45
+  - `@coreui/angular-chartjs` to version 5.7.45
+  - `@coreui/coreui` to version 5.10.0
+  - `@coreui/icons-angular` to version 5.7.45
+  - `@types/node` to version 26.6.11
+  - `@vitest/browser-playwright` to version 5.1.2
+  - `chart.js` to version 4.6.2
+  - `vitest` to version 5.1.2
+
+---
+
 #### `5.7.44` for Angular 22.3.0
 
 - chore(deps): update `@angular/core` to 22.3.0
