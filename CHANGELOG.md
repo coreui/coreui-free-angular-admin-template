@@ -2,6 +2,28 @@
 
 ---
 
+#### `5.7.46` for Angular 22.3.2
+
+- chore(deps): update `@angular/core` to 22.3.2
+  - `@angular/aria` to version 22.3.2
+  - `@angular/cdk` to version 22.3.2
+  - `@angular/common` to version 22.3.2
+  - `@angular/compiler` to version 22.3.2
+  - `@angular/core` to version 22.3.2
+  - `@angular/forms` to version 22.3.2
+  - `@angular/language-service` to version 22.3.2
+  - `@angular/localize` to version 22.3.2
+  - `@angular/platform-browser` to version 22.3.2
+  - `@angular/router` to version 22.3.2
+  - `@coreui/angular` to version 5.7.46
+  - `@coreui/angular-chartjs` to version 5.7.46
+  - `@coreui/icons-angular` to version 5.7.46
+  - `chart.js` to version 4.6.3
+  - `@angular/compiler-cli` to version 22.3.2
+  - `playwright` to version 1.65.2
+
+---
+
 #### `5.7.45` for Angular 22.3.0
 
 - chore(deps): update `@coreui/angular` to 5.7.45
