@@ -92,12 +92,13 @@
             aria-controls="search-button-offcanvas-example"
           />
           <c-offcanvas
+            aria-labelledby="search-button-offcanvas-example-title"
             id="search-button-offcanvas-example"
             placement="end"
             [(visible)]="offcanvasVisible"
           >
             <c-offcanvas-header>
-              <h5 cOffcanvasTitle>Search panel</h5>
+              <h5 cOffcanvasTitle id="search-button-offcanvas-example-title">Search panel</h5>
               <button cButtonClose class="text-reset" (click)="offcanvasVisible.set(false)"></button>
             </c-offcanvas-header>
             <c-offcanvas-body>
