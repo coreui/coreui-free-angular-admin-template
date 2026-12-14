@@ -5,6 +5,7 @@ import { NgScrollHoverVisibility } from 'ngx-scrollbar/addons';
 
 import { IconDirective } from '@coreui/icons-angular';
 import {
+  ButtonCloseDirective,
   ContainerComponent,
   ShadowOnScrollDirective,
   SidebarBrandComponent,
@@ -38,6 +39,7 @@ function isOverflown(element: HTMLElement) {
     SidebarFooterComponent,
     SidebarToggleDirective,
     SidebarTogglerDirective,
+    ButtonCloseDirective,
     ContainerComponent,
     DefaultFooterComponent,
     DefaultHeaderComponent,
