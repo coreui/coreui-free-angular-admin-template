@@ -2,6 +2,30 @@
 
 ---
 
+#### `5.7.48` for Angular 22.3.4
+
+- fix(default-layout): add a close button to the sidebar drawer (#292)
+- chore(deps): update `@angular/core` to 22.3.4
+  - `@angular/aria` to version 22.3.4
+  - `@angular/cdk` to version 22.3.4
+  - `@angular/common` to version 22.3.4
+  - `@angular/compiler` to version 22.3.4
+  - `@angular/core` to version 22.3.4
+  - `@angular/forms` to version 22.3.4
+  - `@angular/language-service` to version 22.3.4
+  - `@angular/localize` to version 22.3.4
+  - `@angular/platform-browser` to version 22.3.4
+  - `@angular/router` to version 22.3.4
+  - `@coreui/angular` to version 5.7.48
+  - `@coreui/angular-chartjs` to version 5.7.48
+  - `@coreui/icons-angular` to version 5.7.48
+  - `@angular/build` to version 22.3.2
+  - `@angular/cli` to version 22.3.2
+  - `@angular/compiler-cli` to version 22.3.4
+  - `playwright` to version 1.66.1
+
+---
+
 #### `5.7.47` for Angular 22.3.3
 
 - chore(deps): update `@angular/core` to 22.3.3
