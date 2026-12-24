@@ -27,7 +27,7 @@ interface IUser {
   name: string;
   state: string;
   registered: string;
-  country: string;
+  country: { name: string; flag: string };
   usage: number;
   period: string;
   payment: string;
@@ -54,7 +54,7 @@ export class DashboardComponent implements OnInit {
       name: 'Yiorgos Avraamu',
       state: 'New',
       registered: 'Mar 15, 2025',
-      country: 'Us',
+      country: { name: 'USA', flag: 'Us' },
       usage: 50,
       period: 'Mar 1, 2026 - Apr 30, 2026',
       payment: 'Mastercard',
@@ -67,7 +67,7 @@ export class DashboardComponent implements OnInit {
       name: 'Avram Tarasios',
       state: 'Recurring ',
       registered: 'Aug 22, 2024',
-      country: 'Br',
+      country: { name: 'Brazil', flag: 'Br' },
       usage: 10,
       period: 'Jan 15, 2026 - Feb 14, 2026',
       payment: 'Visa',
@@ -80,7 +80,7 @@ export class DashboardComponent implements OnInit {
       name: 'Quintin Ed',
       state: 'New',
       registered: 'Nov 7, 2024',
-      country: 'In',
+      country: { name: 'India', flag: 'In' },
       usage: 74,
       period: 'Feb 10, 2026 - Mar 11, 2026',
       payment: 'Stripe',
@@ -93,7 +93,7 @@ export class DashboardComponent implements OnInit {
       name: 'Enéas Kwadwo',
       state: 'Sleep',
       registered: 'Jan 30, 2025',
-      country: 'Fr',
+      country: { name: 'France', flag: 'Fr' },
       usage: 98,
       period: 'Apr 1, 2026 - Apr 30, 2026',
       payment: 'Paypal',
@@ -106,7 +106,7 @@ export class DashboardComponent implements OnInit {
       name: 'Agapetus Tadeáš',
       state: 'New',
       registered: 'Jun 12, 2024',
-      country: 'Es',
+      country: { name: 'Spain', flag: 'Es' },
       usage: 22,
       period: 'Mar 20, 2026 - Apr 19, 2026',
       payment: 'ApplePay',
@@ -119,7 +119,7 @@ export class DashboardComponent implements OnInit {
       name: 'Friderik Dávid',
       state: 'New',
       registered: 'Dec 3, 2025',
-      country: 'Pl',
+      country: { name: 'Poland', flag: 'Pl' },
       usage: 43,
       period: 'Apr 5, 2026 - May 4, 2026',
       payment: 'Amex',
