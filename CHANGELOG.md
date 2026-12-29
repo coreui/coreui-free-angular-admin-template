@@ -2,6 +2,19 @@
 
 ---
 
+#### `5.7.49` for Angular 22.3.4
+
+- fix(dashboard): name the country flags in the users table (#293)
+- chore(deps): update `@coreui/angular` to 5.7.49
+  - `@angular/aria` to version 22.3.5
+  - `@angular/cdk` to version 22.3.5
+  - `@coreui/angular` to version 5.7.49
+  - `@coreui/angular-chartjs` to version 5.7.49
+  - `@coreui/icons-angular` to version 5.7.49
+  - `chart.js` to version 4.6.4
+
+---
+
 #### `5.7.48` for Angular 22.3.4
 
 - fix(default-layout): add a close button to the sidebar drawer (#292)
